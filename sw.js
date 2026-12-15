@@ -5,8 +5,8 @@
  * The strategy is "offline first": every file of the app is stored when the worker installs, so the app opens with
  * no connection from then on. A new build has a new version, which installs a new cache and deletes the old one.
  */
-const VERSION = '7fa0ac9c9fed';
-const FILES = ["apple-touch-icon.png","assets/index-B2KFOyM_.css","assets/index-DpESbR5v.js","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"];
+const VERSION = '5e8bebad594e';
+const FILES = ["apple-touch-icon.png","assets/index-DaBBi2qk.js","assets/index-zNTE5uGt.css","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"];
 const CACHE = 'oche-' + VERSION;
 
 // Paths are relative to where this worker lives, so the app works from any folder (a site root or a sub-path).
